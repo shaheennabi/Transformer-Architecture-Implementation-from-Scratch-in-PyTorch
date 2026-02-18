@@ -1,4 +1,4 @@
-# Transformer Architecture Implementation from Scratch in PyTorch
+# Decoder-Only Transformer Architecture Implementation in Pytorch (Reference work)
 
 A complete implementation of a **Decoder-Only Transformer** (GPT-style) built from the ground up using PyTorch, without relying on high-level abstractions. This implementation includes all core components: token embeddings, positional embeddings, multi-head self-attention, feedforward networks, causal masking, and output logits generation.
 
